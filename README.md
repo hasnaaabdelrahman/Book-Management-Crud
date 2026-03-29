@@ -36,7 +36,7 @@ The goal of this project is to:
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 com.book.application
@@ -49,7 +49,7 @@ com.book.application
 
 ---
 
-## ⚙️ Configuration
+##  Configuration
 
 ```properties
 spring.application.name=application
@@ -108,7 +108,3 @@ DELETE /api/book/v1/deleteBook/{id}
 - Future improvements will include validation, DTOs, and better error handling.
 
 ---
-
-## 👩‍💻 Author
-
-Hasnaa Abdelrahman
